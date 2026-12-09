@@ -267,8 +267,25 @@ All figures below are extracted directly from the paper (`paper/final_paper.docx
 │   └── fig11.png   # TARC
 ├── paper/
 │   └── final_paper.docx   # Full paper
-└── hfss/                  # (add) HFSS project / simulation files
+└── hfss/
+    └── design.zip        # ANSYS HFSS project archive (mimo.aedt + results)
 ```
+
+## HFSS Project Files
+
+The full ANSYS HFSS simulation project is included in [`hfss/design.zip`](hfss/design.zip) (≈ 7.7 MB). It is an ANSYS Electronics Desktop archive containing:
+
+- `mimo.aedt` — the Electronics Desktop project file
+- `HFSSDesign1` — the HFSS design (geometry, ports, boundary and solution setup)
+- `HFSSDesign1.asol` and `HFSSDesign1.results/` — the solved results, adaptive passes, meshes and field data used to produce Figs. 5 – 11
+
+**To open it:**
+
+1. Download and unzip `hfss/design.zip`.
+2. In ANSYS Electronics Desktop (AEDT) 2024 R1 or newer, use **File → Open** and select `mimo.aedt` (or drag the `.aedt` file into AEDT).
+   - Alternatively, rename `design.zip` back to `project_7_v1.aedtz` and double-click it — AEDT will unpack the project and results automatically.
+3. Open the `HFSSDesign1` design; the model already contains the four slotted patches, the strip ground, the 50 Ω ports and the radiation boundary shown in Fig. 4.
+4. Use **Results** to view the S-parameter and diversity plots corresponding to Figs. 5 – 11, or right-click the setup to re-run the analysis.
 
 ## How to Reproduce the Simulation
 
