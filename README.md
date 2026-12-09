@@ -4,6 +4,12 @@
 
 A compact four-port MIMO antenna designed and simulated in **ANSYS HFSS** for sub-6 GHz wideband applications. Each radiating element is a square patch with four diagonal corner slots, fed by a 50 Ω microstrip line. The four elements are placed near the board corners, rotated 90° from each other (pinwheel layout), over a **strip ground** made of four small rectangular strips instead of a full ground plane. The design is single-layer and needs **no vias and no extra decoupling structures**.
 
+## Design
+
+![Design – 3D HFSS model of the proposed four-port MIMO antenna](images/design.png)
+
+3-D model of the proposed four-port MIMO antenna as built in ANSYS HFSS: the four slot-cut square patches and their microstrip feeds sit on the top face, the four ground strips are visible on the back face, and the whole structure is enclosed by the air box (`Box2`) that carries the radiation boundary used for the simulations. The X, Y and Z axes and the 100 mm scale bar confirm the compact 56 × 56 mm board.
+
 ![Front view of the proposed MIMO antenna](images/fig1.png)
 
 ## Key Results
@@ -254,6 +260,7 @@ All figures below are extracted directly from the paper (`paper/final_paper.docx
 .
 ├── README.md
 ├── images/
+│   ├── design.png   # 3-D HFSS model of the antenna
 │   ├── fig1.png    # Front view (geometry + dimensions)
 │   ├── fig2.png    # Back view (strip ground)
 │   ├── fig3.png    # Lateral view (layer stack-up)
